@@ -1,0 +1,19 @@
+#agno imports
+agno
+openai
+ddgs
+
+#api imports
+fastapi[standard]
+uvicorn
+
+#tools imports
+duckduckgo-search
+
+#database imports
+sqlmodel
+pydantic-settings
+psycopg[binary]
+
+
+streamlit
